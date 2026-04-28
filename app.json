@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "The Last Time I",
+    "slug": "the-last-time-i",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "sdkVersion": "54.0.0",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#080D0D"
+      }
+    }
+  }
+}
