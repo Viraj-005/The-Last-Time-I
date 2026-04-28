@@ -1,5 +1,7 @@
 # 🌙 The Last Time I — Luxury Rhythm Tracker
 
+![Hero Image](./assets/hero.png)
+
 [![Expo](https://img.shields.io/badge/Expo-54.0-black?style=for-the-badge&logo=expo)](https://expo.dev/)
 [![Supabase](https://img.shields.io/badge/Supabase-Database-blueviolet?style=for-the-badge&logo=supabase)](https://supabase.com/)
 [![Aesthetic](https://img.shields.io/badge/Aesthetic-Obsidian%20Gold-goldenrod?style=for-the-badge)](https://github.com/yourusername/the-last-time-i)
@@ -92,7 +94,7 @@ The app follows a **Human-Crafted** design philosophy. We avoid garish colors an
 ---
 
 ## 📄 License
-This project is private and intended for personal use.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
 
 ---
 
